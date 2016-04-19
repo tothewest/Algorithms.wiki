@@ -1,3 +1,5 @@
-//FAI (An1,Sem2)
+#  FAI ##(An1,Sem2)
 
--Huffman coding
+##Huffman coding
+
+
